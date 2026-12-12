@@ -28,9 +28,9 @@ Como estudante de **Análise e Desenvolvimento de Sistemas** na Univassouras, fo
 - **Entry Point:** Organização do fluxo de execução com o padrão profissional `if __name__ == "__main__":`.
 
 
-## 🛡️ Meu Foco: Cyber Segurança & Front-end
+## 🛡️ Meu Foco: Cyber Segurança & Back-end
 Embora eu tenha construído este projeto em Python, a lógica de organização e o uso de dicionários que apliquei aqui são fundamentais para o meu entendimento em **Segurança da Informação** (especialmente na manipulação de dados e hashes).
-Além disso, essa base lógica prepara o terreno para eu desenvolver **lógicas complexas no Front-end** futuramente, utilizando estruturas similares como objetos JSON.
+Além disso, essa base lógica prepara o terreno para eu desenvolver **lógicas complexas no Back-end** futuramente, utilizando estruturas similares como objetos JSON.
 
 ---
 ## 👤 Contato
