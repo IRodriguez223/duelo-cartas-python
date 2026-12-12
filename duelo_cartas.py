@@ -54,7 +54,7 @@ def main():
             break #Sai do loop se o número for válido
         except ValueError:
             #Captura o erro caso o usuário digite algo que não seja um número inteiro
-            print("❌ Erro: Por vafor, digite apenas números inteiros!")
+            print("❌ Erro: Por favor, digite apenas números inteiros!")
 
     # 1. Gera as mãos diretamente com os nomes das cartas
     mao_usuario = gerar_mao(quantidade)
